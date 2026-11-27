@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <title>Bank Manager</title>
+        <meta charset="utf-8" >
+        <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
+    </head>
+    <body>
+        <header>
+
+        </header>
+        <main>
+            <form id="frmFuncionario">
+                <table>
+                    <tr>
+                        <td>
+                            <input type="hidden" name="id" id="id"/>
+                            <div>
+                                <label for="nome">Nome*</label>
+                                <input required type="text" name="nome" id="nome"  oninvalid="this.setCustomValidity('Preencha com o nome por favor!')">
+                            </div>
+                            <div>
+                                <label for="idade">Idade</label>
+                                <input required type="text" name="idade" id="idade" oninvalid="this.setCustomValidity('Preencha com a idade por favor!')">
+                            </div>
+                            <div>
+                                <label for="documento">Documento</label>
+                                <input required type="text" name="documento" id="documento" oninvalid="this.setCustomValidity('Preencha com um documento por favor!')">
+                            </div>
+                            <div>
+                                <label for="cargo">Cargo</label>
+                                <select name="cargo" id="cargo" oninvalid="this.setCustomValidity('Selecione um Cargo por favor!')">
+                                    <option value="1">Analista</option>
+                                    <option value="2">Suporte</option>
+                                    <option value="3">QA</option>
+                                    <option value="4">Desenvolvedor</option>
+                                </select>
+
+                            </div>
+                            <div  class="form-action-buttons">
+                                <input type="submit" value="Submit">
+                            </div>
+                        </td>
+                        <td>
+                            <table class="list" id="listaFuncionario">
+                                <thead>
+                                    <tr>
+                                        <th>Nome</th>
+                                        <th>Idade</th>
+                                        <th>Documento</th>
+                                        <th>Cargo</th>
+                                        <th>Acoes</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="funcionariosTable">
+            
+                                </tbody>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </main>
+        <footer>
+
+        </footer>
+    </body>
+    <pre>
+        <script type="text/javascript" src="./assets/js/main.js"></script>
+    </pre>
+
+</html>
